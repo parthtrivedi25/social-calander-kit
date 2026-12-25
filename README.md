@@ -29,7 +29,7 @@ keeps the feed balanced without thinking from zero every morning.
 
 ## Roadmap
 
-- [ ] More business types (gym, cafe, clinic, coaching classes)
+- [x] More business types (gym, cafe, clinic, coaching classes)
 - [ ] Gujarati caption starters
 - [ ] Festival/season overlay for Indian calendar
 - [ ] Printable one-page checklist for shop counters
